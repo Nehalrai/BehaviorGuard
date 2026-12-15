@@ -1,0 +1,63 @@
+{
+  "brute_force": {
+    "precision": 0.896551724137931,
+    "recall": 0.9397590361445783,
+    "f1-score": 0.9176470588235294,
+    "support": 83.0
+  },
+  "credential_stuffing": {
+    "precision": 0.8780487804878049,
+    "recall": 0.8,
+    "f1-score": 0.8372093023255814,
+    "support": 45.0
+  },
+  "device_spoofing": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 2.0
+  },
+  "impossible_travel": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 4.0
+  },
+  "insider_drift": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 2.0
+  },
+  "lateral_movement": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 15.0
+  },
+  "low_and_slow_exfiltration": {
+    "precision": 0.9333333333333333,
+    "recall": 1.0,
+    "f1-score": 0.9655172413793104,
+    "support": 14.0
+  },
+  "none": {
+    "precision": 0.9939759036144579,
+    "recall": 1.0,
+    "f1-score": 0.9969788519637462,
+    "support": 495.0
+  },
+  "accuracy": 0.9727272727272728,
+  "macro avg": {
+    "precision": 0.7127387176966908,
+    "recall": 0.7174698795180723,
+    "f1-score": 0.7146690568115209,
+    "support": 660.0
+  },
+  "weighted avg": {
+    "precision": 0.9666829199715495,
+    "recall": 0.9727272727272728,
+    "f1-score": 0.9694862084672256,
+    "support": 660.0
+  }
+}
